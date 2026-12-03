@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymApp login</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="flex min-h-screen items-center justify-center bg-slate-100 px-4">
+    <main class="w-full max-w-md rounded-2xl bg-white p-8 shadow-lg">
+        <h1 class="mb-2 text-center text-2xl font-bold text-slate-800">
+            Iniciar sesión
+        </h1>
+        <p class="mb-8 text-center text-sm text-slate-500">
+            Ingresa tus datos para continuar
+        </p>
+
+        <form class="space-y-5">
+            <div>
+                <label for="usuario" class="mb-2 block text-sm font-medium text-slate-700">
+                    Usuario
+                </label>
+                <input id="usuario" name="usuario" type="text" autocomplete="username" required
+                    placeholder="Tu nombre de usuario"
+                    class="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-blue-500 focus:ring-2 focus:ring-blue-200" />
+            </div>
+
+            <div>
+                <label for="contrasena" class="mb-2 block text-sm font-medium text-slate-700">
+                    Contraseña
+                </label>
+                <input id="contrasena" name="contrasena" type="password" autocomplete="current-password" required
+                    placeholder="Tu contraseña"
+                    class="w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-blue-500 focus:ring-2 focus:ring-blue-200" />
+            </div>
+
+            <button type="submit"
+                class="w-full rounded-lg bg-blue-600 px-4 py-3 font-semibold text-white transition hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
+                Entrar
+            </button>
+        </form>
+    </main>
+</body>
+
+</html>

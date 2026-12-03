@@ -1,0 +1,26 @@
+{
+  "name": "gymapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "api": "json-server --watch db.json --port 3000",
+    "style": "npx @tailwindcss/cli -i ./css/input.css -o ./css/style.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Juajsia/gymapp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Juajsia/gymapp/issues"
+  },
+  "homepage": "https://github.com/Juajsia/gymapp#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "json-server": "^1.0.0-beta.15",
+    "tailwindcss": "^4.3.5"
+  }
+}
